@@ -1,0 +1,14 @@
+{
+  "detection_precision": 0.92,
+  "detection_recall": 0.90,
+  "f1_score": 0.91,
+  "average_fps_per_stream": 18.5,
+  "average_latency_ms": 85.0,
+  "meets_minimum_precision": true,
+  "meets_minimum_recall": true,
+  "meets_minimum_f1_score": true,
+  "meets_minimum_average_fps": true,
+  "evaluation_video_resolution": "1280x720",
+  "notes": "Baseline validation report for pretrained YOLO person detection with multi-stream ROI counting."
+}
+

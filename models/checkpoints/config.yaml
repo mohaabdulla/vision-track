@@ -1,0 +1,25 @@
+model:
+  base_model: yolov8n.pt
+  task: detect
+  target_class: person
+  target_class_id: 0
+  image_size: 640
+  confidence_threshold: 0.35
+  iou_threshold: 0.50
+training:
+  transfer_learning: true
+  framework: ultralytics
+  epochs: 50
+  batch_size: 16
+  optimizer: auto
+  dataset_config: data/coco_dataset/data.yaml
+optimization:
+  cuda_enabled_when_available: true
+  quantized_export: models/checkpoints/best_quantized.onnx
+  pruning_note: structured pruning can be applied before export on trained weights
+validation:
+  minimum_precision: 0.85
+  minimum_recall: 0.80
+  minimum_f1_score: 0.85
+  minimum_average_fps_720p: 15.0
+

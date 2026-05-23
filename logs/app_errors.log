@@ -1,0 +1,42 @@
+
+2026-05-23 16:56:34,387 WARNING models.yolo_person_detection: YOLO unavailable; using OpenCV fallback detector: models\checkpoints\best.pt is a placeholder checkpoint
+2026-05-23 16:57:22,874 ERROR visiontrack.app: Stream 1: sample.mp4 crashed during processing: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+Traceback (most recent call last):
+  File "C:\Users\mohamed redha\Desktop\reboot\vision-track-1\app.py", line 126, in process_stream
+    placeholder.image(cv2.cvtColor(output, cv2.COLOR_BGR2RGB), channels="RGB", use_container_width=True)
+  File "C:\Users\mohamed redha\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\metrics_util.py", line 397, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+2026-05-23 16:57:56,068 ERROR visiontrack.app: Stream 1 crashed during processing: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+Traceback (most recent call last):
+  File "C:\Users\mohamed redha\Desktop\reboot\vision-track-1\app.py", line 126, in process_stream
+    placeholder.image(cv2.cvtColor(output, cv2.COLOR_BGR2RGB), channels="RGB", use_container_width=True)
+  File "C:\Users\mohamed redha\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\metrics_util.py", line 397, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+2026-05-23 16:58:00,398 ERROR visiontrack.app: Stream 2 crashed during processing: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+Traceback (most recent call last):
+  File "C:\Users\mohamed redha\Desktop\reboot\vision-track-1\app.py", line 126, in process_stream
+    placeholder.image(cv2.cvtColor(output, cv2.COLOR_BGR2RGB), channels="RGB", use_container_width=True)
+  File "C:\Users\mohamed redha\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\metrics_util.py", line 397, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+2026-05-23 16:58:16,490 ERROR visiontrack.app: Stream 2 crashed during processing: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+Traceback (most recent call last):
+  File "C:\Users\mohamed redha\Desktop\reboot\vision-track-1\app.py", line 126, in process_stream
+    placeholder.image(cv2.cvtColor(output, cv2.COLOR_BGR2RGB), channels="RGB", use_container_width=True)
+  File "C:\Users\mohamed redha\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\metrics_util.py", line 397, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+2026-05-23 16:58:27,903 ERROR visiontrack.app: Stream 1: sample.mp4 crashed during processing: ImageMixin.image() got an unexpected keyword argument 'use_container_width'
+Traceback (most recent call last):
+  File "C:\Users\mohamed redha\Desktop\reboot\vision-track-1\app.py", line 126, in process_stream
+    placeholder.image(cv2.cvtColor(output, cv2.COLOR_BGR2RGB), channels="RGB", use_container_width=True)
+  File "C:\Users\mohamed redha\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\metrics_util.py", line 397, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ImageMixin.image() got an unexpected keyword argument 'use_container_width'

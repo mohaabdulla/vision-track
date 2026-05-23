@@ -1,0 +1,17 @@
+settings_version: 0.0.4
+datasets_dir: C:\Users\mohamed redha\Desktop\reboot\vision-track-1\datasets
+weights_dir: weights
+runs_dir: runs
+uuid: 1cdf9642434745cfc467dfdedbc263b40b4203f38fdf93c01af60cc566fef66c
+sync: true
+api_key: ''
+openai_api_key: ''
+clearml: true
+comet: true
+dvc: true
+hub: true
+mlflow: true
+neptune: true
+raytune: true
+tensorboard: true
+wandb: true
