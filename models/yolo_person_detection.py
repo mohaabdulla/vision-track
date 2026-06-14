@@ -15,6 +15,8 @@ import torch
 
 LOGGER = logging.getLogger(__name__)
 PERSON_CLASS_ID = 0
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+os.environ.setdefault("YOLO_CONFIG_DIR", str(PROJECT_ROOT / "logs" / "ultralytics"))
 
 
 @dataclass
@@ -53,7 +55,7 @@ class YOLOPersonDetector:
 
     def _load_model(self) -> None:
         try:
-            local_config = Path("logs/ultralytics").resolve()
+            local_config = PROJECT_ROOT / "logs" / "ultralytics"
             local_config.mkdir(parents=True, exist_ok=True)
             os.environ.setdefault("YOLO_CONFIG_DIR", str(local_config))
             from ultralytics import YOLO
@@ -133,9 +135,10 @@ def export_quantized_onnx(
     weights_path: str | Path = "models/checkpoints/best.pt",
     output_path: str | Path = "models/checkpoints/best_quantized.onnx",
 ) -> bool:
-    """Export a YOLO model to ONNX when Ultralytics is installed and weights exist."""
+    """Export YOLO to ONNX and dynamically quantize weights to QInt8."""
 
     try:
+        from onnxruntime.quantization import QuantType, quantize_dynamic
         from ultralytics import YOLO
 
         weights = Path(weights_path)
@@ -143,10 +146,14 @@ def export_quantized_onnx(
             LOGGER.warning("Skipping ONNX export because %s is missing or a placeholder", weights)
             return False
         model = YOLO(str(weights))
-        model.export(format="onnx", int8=True, dynamic=True, simplify=True)
+        model.export(format="onnx", imgsz=320, dynamic=True, simplify=False)
         exported = weights.with_suffix(".onnx")
         if exported.exists():
-            Path(output_path).write_bytes(exported.read_bytes())
+            quantize_dynamic(
+                model_input=str(exported),
+                model_output=str(output_path),
+                weight_type=QuantType.QInt8,
+            )
         return Path(output_path).exists()
     except Exception as exc:  # pragma: no cover - optional optimization path
         LOGGER.exception("Quantized ONNX export failed: %s", exc)

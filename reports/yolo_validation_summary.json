@@ -1,0 +1,15 @@
+{
+  "command": "yolo detect val model=models/checkpoints/best.pt data=data/coco_dataset/data.yaml imgsz=640 batch=1 device=cpu workers=0",
+  "dataset_config": "data/coco_dataset/data.yaml",
+  "validation_split": "data/coco_dataset/images/val_real",
+  "images": 1,
+  "person_instances": 4,
+  "precision": 1.0,
+  "recall": 0.999,
+  "map50": 0.995,
+  "map50_95": 0.97,
+  "preprocess_ms": 9.2,
+  "inference_ms": 310.6,
+  "postprocess_ms": 4.5,
+  "results_dir": "runs/detect/val3"
+}

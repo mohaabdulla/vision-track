@@ -1,0 +1,6 @@
+path: ../data/coco_dataset
+train: images/train_real
+val: images/val_real
+
+names:
+  0: person

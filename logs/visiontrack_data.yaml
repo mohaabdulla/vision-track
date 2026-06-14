@@ -1,0 +1,5 @@
+path: C:/Users/mohamed redha/Desktop/reboot/vision-track-1/data/coco_dataset
+train: images/train
+val: images/val
+names:
+  0: person

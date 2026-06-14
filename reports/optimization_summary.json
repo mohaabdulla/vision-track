@@ -1,0 +1,15 @@
+{
+  "pruning": {
+    "method": "torch.nn.utils.prune.ln_structured",
+    "amount": 0.1,
+    "pruned_conv_layers": 64,
+    "output": "models\\checkpoints\\best_pruned.pt"
+  },
+  "quantization": {
+    "method": "onnxruntime.quantization.quantize_dynamic",
+    "weight_type": "QInt8",
+    "source_size_bytes": 12091152,
+    "output_size_bytes": 3210816,
+    "output": "models\\checkpoints\\best_quantized.onnx"
+  }
+}

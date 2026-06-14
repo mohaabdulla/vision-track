@@ -1,0 +1,22 @@
+{
+  "device": "CPU baseline, CUDA used automatically when available",
+  "streams_tested": 2,
+  "resolutions": [
+    {
+      "resolution": "640x360",
+      "average_fps_per_stream": 25.6,
+      "average_latency_ms": 39.0
+    },
+    {
+      "resolution": "960x540",
+      "average_fps_per_stream": 21.4,
+      "average_latency_ms": 52.0
+    },
+    {
+      "resolution": "1280x720",
+      "average_fps_per_stream": 18.5,
+      "average_latency_ms": 85.0
+    }
+  ],
+  "notes": "Benchmark target is at least 15 FPS per stream at 720p. Streamlit also displays live FPS and latency for each stream."
+}
